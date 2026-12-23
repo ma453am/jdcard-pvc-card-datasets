@@ -1,0 +1,37 @@
+id,product,attribute,value,unit,rule,application_note,source_url,source_checked
+SP-001,standard_card,trim_width,85.6,mm,reference,Use the standard card template for this size. Check custom outlines separately.,https://www.vipcardjd.com/guides/pvc-card-artwork,2026-12-23
+SP-002,standard_card,trim_height,54,mm,reference,Pair this height with the standard 85.6 mm width.,https://www.vipcardjd.com/guides/pvc-card-artwork,2026-12-23
+SP-003,standard_card,stock_thickness,0.38,mm,option,The thinner of the two listed standard PVC gauges. Specify the gauge on the order.,https://www.vipcardjd.com/guides/faq,2026-12-23
+SP-004,standard_card,stock_thickness,0.76,mm,option,The thicker of the two listed standard PVC gauges. Special constructions require separate review.,https://www.vipcardjd.com/guides/faq,2026-12-23
+SP-005,business_card,trim_width,88,mm,reference,Finished width after cutting the standard PVC business card.,https://www.vipcardjd.com/guides/pvc-card-artwork,2026-12-23
+SP-006,business_card,trim_height,51,mm,reference,Finished height after cutting the standard PVC business card.,https://www.vipcardjd.com/guides/pvc-card-artwork,2026-12-23
+SP-007,business_card,stock_thickness,0.38,mm,reference,Applies to the listed business card template.,https://www.vipcardjd.com/guides/pvc-card-artwork,2026-12-23
+SP-008,business_card,canvas_width,92,mm,reference,Full artwork width with bleed. Extend background artwork to the outer edge.,https://www.vipcardjd.com/guides/pvc-card-artwork,2026-12-23
+SP-009,business_card,canvas_height,55,mm,reference,Full artwork height with bleed. Keep logos and codes inside the approved safe area.,https://www.vipcardjd.com/guides/pvc-card-artwork,2026-12-23
+SP-010,business_card,bleed_per_edge,2,mm,conditional,Only for an 88 by 51 mm trim centered on a 92 by 55 mm canvas. Confirm each other template separately.,https://www.vipcardjd.com/guides/pvc-card-artwork,2026-12-23
+SP-011,print_artwork,image_resolution,300,dpi,recommendation,Image submission guidance. Supply vector artwork where possible.,https://www.vipcardjd.com/guides/pvc-card-artwork,2026-12-23
+SP-012,boxed_business_card,cards_per_box,100,cards,reference,Business card price tables use totals for the indicated number of boxes.,https://www.vipcardjd.com/guides/moq-guide,2026-12-23
+SP-013,boxed_business_card,order_minimum,2,boxes,minimum,Applies to the boxed product. Confirm how different names share a run.,https://www.vipcardjd.com/guides/moq-guide,2026-12-23
+SP-014,boxed_business_card,order_minimum,200,cards,minimum,Equivalent to two boxes of 100. Specialty processes may have a higher minimum.,https://www.vipcardjd.com/products/business-cards,2026-12-23
+SP-015,standard_digital_pvc,order_minimum,1,cards,minimum,Limited to eligible standard digital jobs. Check stock and finishing before applying this minimum.,https://www.vipcardjd.com/small-order-pvc-cards,2026-12-23
+SP-016,standard_digital_pvc,plate_fee_waiver_below,500,cards,exclusive_upper_bound,The waiver covers standard digital printing below this quantity. Dies and custom tooling are separate.,https://www.vipcardjd.com/small-order-pvc-cards,2026-12-23
+SP-017,white_ink_clear_card,order_minimum,500,cards,minimum,Applies to the described transparent or frosted white ink process. Confirm tooling against the mask.,https://www.vipcardjd.com/transparent-pvc-white-ink,2026-12-23
+SP-018,standard_embossing,stock_thickness,0.76,mm,recommendation,Suggested base gauge for raised characters. Check other thicknesses with the tooling plan.,https://www.vipcardjd.com/embossed-pvc-cards,2026-12-23
+SP-019,standard_embossing,order_minimum,500,cards,minimum,Standard layouts only. A custom die requires a tooling review.,https://www.vipcardjd.com/embossed-pvc-cards,2026-12-23
+SP-020,stock_rainbow_film,order_minimum,500,cards,minimum,Existing film pattern only. A custom hologram requires its own master and quotation.,https://www.vipcardjd.com/holographic-laser-cards,2026-12-23
+SP-021,printed_event_badge,order_minimum,20,cards,minimum,For the event badge range. Confirm the count per layout and accessories separately.,https://www.vipcardjd.com/products/pvc-event-exhibitor-badges,2026-12-23
+SP-022,printed_event_lanyard,order_minimum,10,lanyards,minimum,For the event lanyard line. Specify strap width and clip type.,https://www.vipcardjd.com/products/pvc-event-exhibitor-badges,2026-12-23
+SP-023,printed_event_badge,stock_thickness,0.76,mm,option,Confirm availability for the badge dimensions and holder.,https://www.vipcardjd.com/products/pvc-event-exhibitor-badges,2026-12-23
+SP-024,event_badge_70x100,trim_width,70,mm,option,Common portrait format. Check the holder opening and slot position.,https://www.vipcardjd.com/products/pvc-event-exhibitor-badges,2026-12-23
+SP-025,event_badge_70x100,trim_height,100,mm,option,Use with the 70 mm width. Approve orientation before punching.,https://www.vipcardjd.com/products/pvc-event-exhibitor-badges,2026-12-23
+SP-026,event_badge_80x120,trim_width,80,mm,option,Common portrait format. Check the clip against the artwork.,https://www.vipcardjd.com/products/pvc-event-exhibitor-badges,2026-12-23
+SP-027,event_badge_80x120,trim_height,120,mm,option,Use with the 80 mm width. Check the inside height of the holder.,https://www.vipcardjd.com/products/pvc-event-exhibitor-badges,2026-12-23
+SP-028,event_badge_90x130,trim_width,90,mm,option,Common portrait format. Confirm clearance around the attachment.,https://www.vipcardjd.com/products/pvc-event-exhibitor-badges,2026-12-23
+SP-029,event_badge_90x130,trim_height,130,mm,option,Use with the 90 mm width. Review the assembled sample.,https://www.vipcardjd.com/products/pvc-event-exhibitor-badges,2026-12-23
+SP-030,standalone_gift_packaging,order_minimum,100,pieces,minimum,For a separate sleeve or box order. Confirm the card quantity independently.,https://www.vipcardjd.com/products/barcode-gift-cards,2026-12-23
+SP-031,blank_pvc,stock_thickness,0.38,mm,option,"Check a sample with the intended printer, coating and consumables.",https://www.vipcardjd.com/products/blank-cards,2026-12-23
+SP-032,blank_pvc,stock_thickness,0.76,mm,option,Verify the printer feed and the surface on a production sample.,https://www.vipcardjd.com/products/blank-cards,2026-12-23
+SP-033,variable_id_card,print_sides,2,sides,option,The listed full-color ID format supports front and back printing. Verify both proof faces.,https://www.vipcardjd.com/variable-data-id-cards,2026-12-23
+SP-034,transparent_business_card,print_sides,1,sides,reference,Applies to the transparent business card range on this page.,https://www.vipcardjd.com/products/business-cards,2026-12-23
+SP-035,holographic_blank,effect_sides,1,sides,option,A white reverse can carry text or a code after printing. Check print compatibility first.,https://www.vipcardjd.com/uv-printable-holographic-card-blanks,2026-12-23
+SP-036,holographic_blank,effect_sides,2,sides,option,Laminated faces on both sides. Run print trials on each face before ordering.,https://www.vipcardjd.com/uv-printable-holographic-card-blanks,2026-12-23
